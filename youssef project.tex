@@ -1,0 +1,378 @@
+\documentclass{article}
+
+\usepackage{graphicx}
+\usepackage{amsmath}
+\graphicspath{{competence_latex/evidence/}}
+
+\title{The Fifth Protocol: Investigation Report}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\begin{center}
+  \includegraphics[height=0.8\textheight]{investigator.jpg}
+
+  \textbf{The investigator}
+\end{center}
+\newpage
+\maketitle
+
+\section{Introduction}
+
+On 15 December 2026, a security alert was triggered inside Research Facility 17.
+Four guests were present in the building at that moment. The purpose of this
+investigation is to identify the guest who is not human.
+
+To reach a conclusion, we compared five sources: the guest registry, the
+photographs, the medical report, the security access log and the recovered
+archive. Some details are clues and others are distractions, so we did not
+rely on a single strange detail: a guest is only identified when several
+sources point to the same person.
+
+\section{Suspect File}
+
+\subsection{Profiles}
+
+\begin{itemize}
+  \item \textbf{Guest 1 -- Daniel Mercer}: 29 years old, British, mechanical
+        engineer. Arrived at 00:48 for a technical consultation.
+  \item \textbf{Guest 2 -- Elena Moretti}: 32 years old, Italian, medical
+        researcher. Arrived at 00:53 for a research meeting.
+  \item \textbf{Guest 3 -- Adrian Cole}: 27 years old, Canadian, data analyst.
+        Arrived at 01:06 for a systems audit.
+  \item \textbf{Guest 4 -- Claire Bennett}: 41 years old, French, legal
+        consultant. Arrived at 01:14 for a contract review.
+\end{itemize}
+
+\subsection{Photographs}
+
+The photographs of the four guests, taken in the interview room, are shown in
+Figure~\ref{fig:guests}.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tabular}{cc}
+    \includegraphics[width=0.4\textwidth]{guest_1.png} &
+    \includegraphics[width=0.4\textwidth]{guest_2.png} \\
+    Guest 1 -- Daniel Mercer & Guest 2 -- Elena Moretti \\
+    \includegraphics[width=0.4\textwidth]{guest_3.png} &
+    \includegraphics[width=0.4\textwidth]{guest_4.png} \\
+    Guest 3 -- Adrian Cole & Guest 4 -- Claire Bennett \\
+  \end{tabular}
+  \caption{Photographs of the four guests in the interview room.}
+  \label{fig:guests}
+\end{figure}
+
+\subsection{Observations}
+
+For each guest, we gave a suspicion level from one star ($\star$) to five
+stars ($\star\star\star\star\star$), and we updated it as the evidence came in.
+
+\begin{itemize}
+  \item \textbf{Guest 1}: he appeared tense during questioning. The elevated
+        stress can be due to the stress of the investigation, so his
+        suspicion level remains one star: $\star$.
+  \item \textbf{Guest 2}: she became emotional during questioning. Like
+        Guest 1, this is a normal human reaction to the stress of an
+        incident. Suspicion level: $\star$.
+  \item \textbf{Guest 3}: he remained \textit{unusually calm} during
+        questioning, his employment history was only partially verified, and
+        several sections of his access record are missing. Suspicion level:
+        $\star\star\star$, but this cannot prove that he is the one. In
+        his photograph, he also has a fresh scratch on his left cheek.
+  \item \textbf{Guest 4}: she cooperated fully with security. No previous
+        access to Facility 17 was recorded, which is normal for a guest.
+        Suspicion level: $\star$.
+  \item The registry warns that \textit{``names can be misleading''}. The
+        photographs of Guest 1 and Guest 2 seem to be swapped: the
+        photograph of Guest 1 shows a woman, and the photograph of Guest 2
+        shows a man. Each photograph matches the description of the other
+        guest (Guest 2 became emotional, Guest 1 appeared tense), so we
+        consider it a labelling mix-up and not evidence against one guest.
+\end{itemize}
+
+\section{Medical Analysis}
+
+All four guests were examined under identical conditions. The relevant
+measurements are reproduced in Table~\ref{tab:medical}. Blood type was left
+out: a rare blood type says nothing about whether a person is human.
+
+\begin{table}[htbp]
+  \centering
+  \begin{tabular}{|l|c|c|c|c|c|}
+    \hline
+    Guest & $T$ ($^{\circ}$C) & $P$ (bpm) & Oxygen (\%) & Blood pressure & $B$ \\
+    \hline
+    Guest 1 & 36.8 & 82 & 98  & 124/79 & 4 \\
+    Guest 2 & 37.1 & 91 & 97  & 131/84 & 12 \\
+    Guest 3 & 35.6 & 48 & 100 & 109/68 & 46 \\
+    Guest 4 & 36.7 & 76 & 99  & 118/74 & 7 \\
+    \hline
+    Normal range & 36.5--37.5 & 60--100 & 95--100 & -- & -- \\
+    \hline
+  \end{tabular}
+  \caption{Medical measurements and Biological Deviation Index of each guest.}
+  \label{tab:medical}
+\end{table}
+
+\subsection{Biological Deviation Index}
+
+The Biological Deviation Index is defined by
+\[
+  B = 10|T - 37| + |P - 80|
+\]
+where $T$ is the body temperature in degrees Celsius and $P$ is the resting
+pulse in beats per minute. For each guest:
+\begin{itemize}
+  \item Guest 1: $B = 10|36.8 - 37| + |82 - 80| = 10 \times 0.2 + 2 = 4$
+  \item Guest 2: $B = 10|37.1 - 37| + |91 - 80| = 10 \times 0.1 + 11 = 12$
+  \item Guest 3: $B = 10|35.6 - 37| + |48 - 80| = 10 \times 1.4 + 32 = 46$
+  \item Guest 4: $B = 10|36.7 - 37| + |76 - 80| = 10 \times 0.3 + 4 = 7$
+\end{itemize}
+
+Guest 3 has by far the highest index (46, while the other guests are between
+4 and 12). His temperature and his pulse are both below the normal range, his
+oxygen is exactly 100\%, his measurements were repeated twice and did not
+change, and he reported feeling completely normal. The medical unit says to
+interpret the measurements together: one value alone could be normal, but
+together they describe a body that does not react like a stressed human. A
+high index alone does not prove anything, so we compare it with the other
+evidence.
+
+\section{Security Record}
+
+All four guests entered through Main Entrance A. Then, each guest went to a
+room for the work assigned, except Guest 3: from the documents, we do not know
+exactly what he did. The relevant events of the access log are:
+\begin{enumerate}
+  \item 01:51 -- Guest 3's badge is refused at Laboratory Sector D.
+  \item 01:52 -- A second access attempt is made at Sector D.
+  \item 01:53 to 01:54 -- Biometric verification is started and fails.
+  \item 01:55 -- A manual security override is requested.
+  \item 01:57 -- The Sector D camera feed is interrupted.
+  \item 02:01 -- Guest 3's badge is detected near the Sector D exit.
+  \item 02:04 -- The camera feed is restored.
+  \item 02:09 to 02:15 -- Guests 1, 2 and 4 return to the Main Hall. Guest 3
+        does not.
+  \item 02:17 -- The security alert is triggered.
+\end{enumerate}
+
+The first event already puts more attention on Guest 3, and we also have a
+second attempt at 01:52, made by an anonymous person: the log does not say who.
+
+From these events, we could say that Guest 3 overrode the lock, entered and
+left. But we cannot say it so fast: the log says that Guest 3's
+\textbf{badge} was detected, the badge, not the person. Someone could have
+played with the records to put it all on Guest 3.
+
+The system note gives four possible causes for a failed biometric
+verification:
+\begin{itemize}
+  \item scanner malfunction;
+  \item incorrect positioning, which is unlikely, since it failed on two
+        attempts;
+  \item a damaged biometric profile, which nothing in the files supports;
+  \item \textbf{unmatched biological characteristics}: the body at the
+        scanner is not the body in the profile.
+\end{itemize}
+
+Guest 3 never returned to the Main Hall. His absence suggests that he tried
+to flee.
+
+\section{Archive}
+
+Now we go to the archive and note the abnormalities to make the final
+decision. The archive contains 15 lines, and most of them are distractions.
+The registry gives a hint: \textit{``When a word becomes important, its size
+may tell you where to look next.''} The size of a word is its number of
+letters. The important word of the investigation is \textit{Laboratory},
+which has 10 letters, and line 10 of the archive reads: \textit{``Compare the
+subject with what the camera sees twice.''} It is the only line that is an
+instruction and not a fact, so we focus on it.
+
+Other lines confirm what we found:
+\begin{itemize}
+  \item Line 12: the biometric scanner completed a self-test after the
+        incident. The scanner was working, so the problem is the person, not
+        the machine.
+  \item Line 13: no emergency door was opened. Guest 3 tried to flee, but he
+        did not get out: he is still inside the facility.
+  \item Line 5: no external vehicle entered after 01:20, so nobody new came
+        from outside. The non-human guest is one of the four.
+  \item Line 8: no unusual sound was detected near Sector D, but we noted
+        that the Sector D entrance was overridden. Nobody broke the door; it
+        was opened with the override.
+  \item Line 14: Camera 05 recorded movement at 02:03, while the Sector D
+        camera was still cut. Another camera saw someone moving.
+  \item Line 7: Camera 07 briefly lost synchronization with the central
+        server, so the cameras had problems that night, not only in Sector D.
+  \item Line 9: one surveillance image was partially corrupted during
+        recovery. It may be the image that showed the intruder.
+\end{itemize}
+
+In every photograph, the camera sees the guest twice: the person, and the
+reflection in the table. Figure~\ref{fig:reflection} shows the reflections of
+Guest 3 and Guest 4 with the brightness increased.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.9\textwidth]{reflection_evidence.png}
+  \caption{Table reflections, brightened. Top: Guest 3, a face appears where
+  only his crossed arms should be. Bottom: Guest 4, only her arms and hands
+  are reflected.}
+  \label{fig:reflection}
+\end{figure}
+
+The reflections of Guests 1, 2 and 4 match their bodies. The reflection of
+Guest 3 does not match him: the subject is not what the camera sees. After
+the medical data, the security record and the archive, we add two stars to
+Guest 3, whose suspicion level becomes $\star\star\star\star\star$.
+
+\section{Distractions}
+
+We also checked the details that turned out to be distractions:
+\begin{itemize}
+  \item Blood type: Guest 3 has the rare type AB-, but a rare blood type does
+        not mean a person is not human.
+  \item Laboratory temperature stayed stable (line 2) and Camera 02 saw no
+        activity in the west corridor (line 1): these lines do not point to
+        any guest.
+  \item Guest 1 stayed only nine minutes in Technical Corridor C (line 4) and
+        was recorded in the Main Hall at 02:09, so 29 minutes are unexplained.
+        What did he do? But Guests 2 and 4 also have no record between
+        entering their rooms and returning to the Main Hall, so this gap does
+        not point only at him.
+  \item Guest 2 contacted Medical Unit B before the alert (line 6) and
+        Guest 4 asked for the conference archive (line 3): both fit their
+        jobs.
+\end{itemize}
+
+\section{Alternative Theory: Guest 1}
+
+Before deciding, we tested a second theory: Guest 1 is the intruder, Guest 2
+helped him, and Guest 3 was framed.
+
+\subsection{Guest 1 used Guest 3's badge}
+
+\begin{itemize}
+  \item The access log follows badges, not people. ``Guest 3 attempted
+        access'' only means that the badge of Guest 3 was used. The registry
+        warns that \textit{``names can be misleading''}.
+  \item From 01:06 to 01:51, the log never shows Guest 3 anywhere: 45 minutes
+        in which his badge could have been taken.
+  \item Guest 1 stayed only nine minutes in Technical Corridor C, so he left
+        around 01:40. Nobody knows where he was until 02:09, and all the
+        Sector D events happened inside this gap.
+  \item Guest 1 was the first guest back in the Main Hall, 8 minutes after
+        the badge left Sector D and 6 minutes after Camera 05 recorded
+        movement.
+  \item Guest 1 is a mechanical engineer and was in the Technical Corridor,
+        so he could have requested the manual override at 01:55, cut the
+        Sector D camera at 01:57 and caused Camera 07 to lose
+        synchronization.
+  \item The biometric verification failed because the body at the scanner was
+        not Adrian Cole's body: it was Guest 1 holding Guest 3's badge.
+  \item Guest 1 was tense during questioning and had an elevated stress
+        response: the stress of someone who has just done it.
+\end{itemize}
+
+\subsection{Guest 3 was framed}
+
+\begin{itemize}
+  \item Several sections of Guest 3's access record are missing. Guest 1 could
+        have erased them so that Guest 3 has no alibi.
+  \item Guest 3 came for a systems audit: he was the one who could find the
+        tampering, so he was the perfect person to blame.
+  \item Guest 3 was unusually calm because he knew he had done nothing.
+  \item Guest 3 never returned to the Main Hall because he had no badge: a
+        person without a badge is invisible in a badge log. Guest 1 was
+        present because he came back with his own badge.
+\end{itemize}
+
+\subsection{Guest 2 changed the medical record}
+
+\begin{itemize}
+  \item Guest 2 is a medical researcher with verified medical credentials.
+  \item At 01:26 she entered Medical Wing B, the first move of any guest, and
+        she contacted Medical Unit B before the alert, before anyone knew that
+        something had happened.
+  \item The medical screening of all guests was done in Medical Unit B.
+  \item The measurements of Guest 3 were exactly the same twice and his oxygen
+        is exactly 100\%. Real measurements always change a little, so it
+        looks like someone typed them. He felt normal because his body is
+        normal; only the record is strange.
+  \item Guest 2 was visibly distressed and her pulse was high (91 bpm).
+  \item Guests 1 and 2 arrived first, 5 minutes apart (00:48 and 00:53), and
+        Guest 2 came back to the Main Hall 3 minutes after Guest 1.
+\end{itemize}
+
+\subsection{Shapeshifter or clone}
+
+If Guest 1 is not human, he could be a shapeshifter: he copies the face of
+Guest 3 but not his biology, so the biometric verification fails, and the
+camera is cut at 01:57 so that he can change back. He could also be an
+artificial clone: one Guest 1 stays visible while the other goes to Sector D.
+
+\subsection{Why we rejected this theory}
+
+\begin{enumerate}
+  \item The archive says that numbers are usually more reliable, but this
+        theory needs the medical numbers of Guest 3 to be fake.
+  \item It needs things that no file shows: a stolen badge, and a medical
+        report changed by Guest 2 although it was signed by Dr. M. Hayes.
+  \item Erasing access records does not explain why the employment history of
+        Guest 3 was only partially verified.
+  \item The 29 minutes of Guest 1 are not unique: Guests 2 and 4 also have no
+        record between entering their rooms and returning to the Main Hall.
+  \item The badge point does not choose between the theories: in both cases,
+        the body at the scanner is not the real Adrian Cole.
+  \item Guest 1 has normal medical values ($B = 4$), verified identity
+        documents, and a reflection that matches his body. If he were a
+        shapeshifter or a clone, his reflection should be the one that does
+        not match, but it is the reflection of Guest 3 that does not match.
+\end{enumerate}
+
+This theory explains some details, but the evidence points to Guest 3, not to
+Guest 1.
+
+\section{Chain of Evidence}
+
+Each discovery led us to the next one:
+\begin{enumerate}
+  \item The registry made Guest 3 suspicious: unusually calm, partially
+        verified, with missing access records.
+  \item The medical report gave him the highest index, but one strange value
+        is not enough, so we checked the access log.
+  \item The access log showed his badge refused at Sector D and a failed
+        biometric verification.
+  \item Archive line 12 ruled out a scanner malfunction, so the biology did
+        not match.
+  \item The word \textit{Laboratory} (10 letters) led us to archive line 10:
+        compare the subject with what the camera sees twice.
+  \item The photographs showed that only Guest 3's reflection does not match
+        him.
+\end{enumerate}
+
+\section{Conclusion}
+
+We conclude that \textbf{Guest 3, registered as Adrian Cole, is not human}.
+This conclusion is supported by evidence from different sources:
+\begin{enumerate}
+  \item \textbf{Medical report}: his Biological Deviation Index is 46, far
+        above the other guests (Table~\ref{tab:medical}), his measurements did
+        not change when repeated, and he felt normal.
+  \item \textbf{Access log and archive}: his biometric verification failed,
+        and since the scanner passed its self-test, the only remaining
+        explanation is unmatched biological characteristics.
+  \item \textbf{Photographs and archive}: following the clue to line 10, his
+        reflection does not match the subject (Figure~\ref{fig:reflection}).
+  \item \textbf{Guest registry}: he stayed unusually calm, his employment
+        history was only partially verified, and parts of his access record
+        are missing.
+\end{enumerate}
+
+None of these details would be enough alone. Together, they all point to the
+same guest.
+
+\end{document}
